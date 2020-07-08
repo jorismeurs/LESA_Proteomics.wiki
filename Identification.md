@@ -43,3 +43,6 @@ To combine the search results using PeptideShaker, execute the following command
 ### Generate Extended PSM report
 The report file is important for further use in spectral library generation, annotation and quantification. To generate the report, execute the following command <br/>
 `this = this.generateReport` <br/>
+
+# Protein identification using a spectral library
+If not created, first follow the steps for generating a [spectral library](https://github.com/jorismeurs/LESA_Proteomics/wiki/Library)
