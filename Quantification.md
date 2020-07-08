@@ -18,3 +18,16 @@ Peptide ion intensities are then retrieved via executing <br/>
 The output intensities are stored in `this.output.MS1Data.peptideIntensity`
 <br/>
 
+# MS<sup>2</sup> quantification
+
+## Quantification from search results
+Under development
+
+## Quantification from library identification
+If identification has been using `this = this.libraryID` perform the following command to do MS<sup>2</sup> quantification <br/>
+`this = this.MS2QuantLibrary` <br/>
+<br/>
+The user will be prompted to input a peptide of interest. That peptide will be searched against the available library. The spectrum with the highest cosine correlation is used for quantification. For the top N most intense fragments the intensity is retrieved (default N = 3). The user can change N, e.g. to 5  <br/>
+`this.settings.topNFragments = 5` <br/>
+<br/>
+ 
