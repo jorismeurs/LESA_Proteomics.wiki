@@ -2,7 +2,7 @@
 
 ## Before starting identification
 
-* Copy the .FASTA file to .../LESAProteomics/identification/SearchGUI-3.3.20/
+* Copy the .FASTA file to `.../LESAProteomics/identification/SearchGUI-3.3.20/`
 
 
 ### Initiate class
@@ -23,4 +23,4 @@ Currently, the following search algorithms are supported: X!Tandem, MSGF+, and O
 ` settings.refinement` Performing refinement after search (0: no, 1: yes) <br/> 
 ` settings.minPrecMZ` Minimum _m/z_ of the precursor ion <br/> 
 <br/>
-Alternatively, a pre-made .par file can be copied to .../LESAProteomics/identification/SearchGUI-3.3.20/ <br/>
+Alternatively, a pre-made .par file can be copied to `.../LESAProteomics/identification/SearchGUI-3.3.20/` <br/>
