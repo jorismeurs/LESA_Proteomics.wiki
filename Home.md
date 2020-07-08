@@ -1,4 +1,5 @@
-# Home page
+# LESAProteomics
+Processing LESA-MS/MS data for protein identification and quantification
 
 ![](https://github.com/jorismeurs/LESA_Proteomics/blob/master/wiki/LESAProteomics.png)
 
