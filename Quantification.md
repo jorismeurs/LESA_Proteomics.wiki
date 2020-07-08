@@ -21,7 +21,10 @@ The output intensities are stored in `this.output.MS1Data.peptideIntensity`. TIC
 # MS<sup>2</sup> quantification
 
 ## Quantification from search results
-Under development
+To start quantification from search results, execute <br/>
+`this = this.MS2QuantSearch` <br/><br/>
+
+The user has to select a peptide interest after which the scan per file will be retrieved. The output `this.output.topN` will contain the top N most intense fragment ions. N can be changed to e.g. five through `this.settings.topNFragments = 5`. The spectra used for quantification are stored in `this.output.MS2Data.quantSpectrum`.
 
 ## Quantification from library identification
 If identification has been using `this = this.libraryID` perform the following command to do MS<sup>2</sup> quantification <br/>
