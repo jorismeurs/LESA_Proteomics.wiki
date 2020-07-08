@@ -15,7 +15,7 @@ The most intense scan (highest total ion current) is selected for peak picking u
 
 Peptide ion intensities are then retrieved via executing <br/>
 `this this.getMS1Intensity` <br/>
-The output intensities are stored in `this.output.MS1Data.peptideIntensity`
+The output intensities are stored in `this.output.MS1Data.peptideIntensity`. TIC data can be retrieved from `this.output.MS1Data.totIonCurrent`. Peak list can be retrieved from `this.data.peakList`.
 <br/>
 
 # MS<sup>2</sup> quantification
