@@ -45,4 +45,6 @@ The report file is important for further use in spectral library generation, ann
 `this = this.generateReport` <br/>
 
 # Protein identification using a spectral library
-If not created, first follow the steps for generating a [spectral library](https://github.com/jorismeurs/LESA_Proteomics/wiki/Library)
+If not created, first follow the steps for generating a [spectral library](https://github.com/jorismeurs/LESA_Proteomics/wiki/Libraries) <br/> <br/>
+
+Run `this = this.libraryID` to perform identification via a spectral library. The identification data is stored in `this.output.libraryID`.
