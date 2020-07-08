@@ -1,6 +1,6 @@
 # Home page
 
-
+![](https://github.com/jorismeurs/LESA_Proteomics/blob/master/wiki/LESAProteomics.png)
 
 ## Menu
 1. [Introduction](https://github.com/jorismeurs/LESA_Proteomics/wiki/Introduction)
