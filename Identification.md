@@ -27,8 +27,8 @@ Alternatively, a pre-made .par file can be copied to `.../LESAProteomics/identif
 
 ### Run SearchGUI
 In order to run SearchGUI, execute the following command <br/>
-`this = this.runSearch` </br>
-</br>
+`this = this.runSearch` <br/>
+<br/>
 The user will be prompted by the message the select the search algorithms </br>
 * X!Tandem: 1
 * MSGF: 2
