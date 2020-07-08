@@ -24,3 +24,22 @@ Currently, the following search algorithms are supported: X!Tandem, MSGF+, and O
 ` settings.minPrecMZ` Minimum _m/z_ of the precursor ion <br/> 
 <br/>
 Alternatively, a pre-made .par file can be copied to `.../LESAProteomics/identification/SearchGUI-3.3.20/` <br/>
+
+### Run SearchGUI
+In order to run SearchGUI, execute the following command <br/>
+`this = this.runSearch` </br>
+</br>
+The user will be prompted by the message the select the search algorithms </br>
+* X!Tandem: 1
+* MSGF: 2
+* OMSSA: 3
+</br>
+Thermo .RAW files will automatically converted to .MGF using ProteoWizard. Wait till search has completed <br/> <br/>
+
+### Run PeptideShaker
+To combine the search results using PeptideShaker, execute the following command <br/>
+`this = this.PeptideShaker` <br/>
+
+### Generate Extended PSM report
+The report file is important for further use in spectral library generation, annotation and quantification. To generate the report, execute the following command <br/>
+`this = this.generateReport` <br/>
