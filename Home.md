@@ -15,8 +15,8 @@
 
 ### Download SearchGUI and PeptideShaker
 * Download [SearchGUI](http://compomics.github.io/projects/searchgui)
-* Extract the files to the following folder `.../LESA_Proteomics/LESAProteomics/identification
+* Extract the files to the following folder `.../LESA_Proteomics/LESAProteomics/identification`
 * Set `obj.settings.SearchGUIVersion` in the `LESAProteomics` class to the current SearchGUI version
 * Download [PeptideShaker](http://compomics.github.io/projects/peptide-shaker)
-* Extract the files to the following folder `.../LESA_Proteomics/LESAProteomics/identification
+* Extract the files to the following folder `.../LESA_Proteomics/LESAProteomics/identification`
 * Set `obj.settings.PeptideShakerVersion` in the `LESAProteomics` class to the current PeptideShaker version
