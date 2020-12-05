@@ -9,7 +9,7 @@ Processing LESA-MS/MS data for protein identification and quantification
 3. [Spectal libraries](https://github.com/jorismeurs/LESA_Proteomics/wiki/Libraries)
 4. [Spectral annotation](https://github.com/jorismeurs/LESA_Proteomics/wiki/Annotation)
 5. [Protein quantification](https://github.com/jorismeurs/LESA_Proteomics/wiki/Quantification)
-6. [Example data](https://github.com/jorismeurs/LESA_Proteomics/wiki/Quantification)
+6. [Example data](https://github.com/jorismeurs/LESA_Proteomics/wiki/Example_data)
 
 ## Prerequisites
 
