@@ -20,11 +20,19 @@ FASTA file: [MYG_HORSE.fasta](https://github.com/jorismeurs/LESA_Proteomics/blob
 | Precursor tolerance| 0.02 Da   |
 | Search algorithm | X!Tandem    |
 | Charge range | 2-4+ |
+| Peptide length | 6-25 |
+| Annotation level | 0 |
+| Gene mapping | 0|
 
 ### X!Tandem settings
 |**Parameter**|**Setting**|
 |--------------------|-----------|
 | Dynamic range | 1000 |
+| Minimum fragment | _m/z_ 100 |
+| Acetyl | 0 |
+| Pyrolidone | 0 |
+| Refinement | 0 |
+| Minimum precursor _m/z_ | 400 |
 
 ## MS<sup>1</sup> results
 
