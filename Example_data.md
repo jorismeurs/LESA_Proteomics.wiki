@@ -1,14 +1,16 @@
 # Example data for testing LESA_Proteomics
 
 ## File description
-Bovine serum albumin dilutions (1x and 0.5x) digested for overnight at 37<sup>o</sup>C with sequencing grade trypsin. Each concentration was analyzed in five repeats on a Droplet Microarray. LESA-MS/MS analysis was performed using a TriVersa Nanomate coupled to a Q Exactive plus mass spectrometer. The extraction solvent used was ACN/H<sub>2</sub>O/HCOOH 50:50:0.1 (v/v/v) <br>
+Bovine serum albumin dilutions (1x and 0.5x) digested for overnight at 37<sup>o</sup>C with sequencing grade trypsin. Each concentration was analyzed in triplicate. nanoESI-MS/MS analysis was performed using a TriVersa Nanomate coupled to a Q Exactive plus mass spectrometer. The analyte solution contained ACN/H<sub>2</sub>O/HCOOH 50:50:0.1 (v/v/v) <br>
 |**File name** | **BSA concentration**|
 |--------------|----------------------|
-|BSA_high|1x|
-|BSA_low|0.5x|
+|Infusion_DDA_BSA_high|1x|
+|Infusion_DDA_BSA_low|0.5x|
 
 ## Test settings
-FASTA file: [MYG_HORSE.fasta](https://github.com/jorismeurs/LESA_Proteomics/blob/master/example_data/MYG_HORSE.fasta)
+Parameter file [BSA.par](https://github.com/jorismeurs/LESA_Proteomics/blob/master/example_data/BSA.par)
+FASTA file: [BSA_concatenated_target_decoy.fasta](https://github.com/jorismeurs/LESA_Proteomics/blob/master/example_data/BSA_concatenated_target_decoy.fasta)
+Indexed FASTA: [BSA_concatenated_target_decoy.fasta.cui](https://github.com/jorismeurs/LESA_Proteomics/blob/master/example_data/BSA_concatenated_target_decoy.fasta.cui)
 
 ### General settings
 |**Search parameter**|**Setting**|
