@@ -8,9 +8,9 @@ Bovine serum albumin dilutions (1x and 0.5x) digested for overnight at 37<sup>o<
 |Infusion_DDA_BSA_low|0.5x|
 
 ## Test settings
-Parameter file [BSA.par](https://github.com/jorismeurs/LESA_Proteomics/blob/master/example_data/BSA.par)
-FASTA file: [BSA_concatenated_target_decoy.fasta](https://github.com/jorismeurs/LESA_Proteomics/blob/master/example_data/BSA_concatenated_target_decoy.fasta)
-Indexed FASTA: [BSA_concatenated_target_decoy.fasta.cui](https://github.com/jorismeurs/LESA_Proteomics/blob/master/example_data/BSA_concatenated_target_decoy.fasta.cui)
+Parameter file: [BSA.par](https://github.com/jorismeurs/LESA_Proteomics/blob/master/example_data/BSA.par) <br>
+FASTA file: [BSA_concatenated_target_decoy.fasta](https://github.com/jorismeurs/LESA_Proteomics/blob/master/example_data/BSA_concatenated_target_decoy.fasta) <br>
+Indexed FASTA: [BSA_concatenated_target_decoy.fasta.cui](https://github.com/jorismeurs/LESA_Proteomics/blob/master/example_data/BSA_concatenated_target_decoy.fasta.cui) <br>
 
 ### General settings
 |**Search parameter**|**Setting**|
