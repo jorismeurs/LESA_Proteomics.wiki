@@ -34,4 +34,4 @@ Indexed FASTA: [BSA_concatenated_target_decoy.fasta.cui](https://github.com/jori
 | Minimum precursor _m/z_ | 400 |
 
 ## MS<sup>2</sup> results
-![MS2 Fold Change](https://github.com/jorismeurs/LESA_Proteomics/blob/master/wiki/MS2_quant.png)
+![](https://github.com/jorismeurs/LESA_Proteomics/blob/master/wiki/MS2_quant.png)
