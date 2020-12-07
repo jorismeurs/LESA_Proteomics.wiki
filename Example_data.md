@@ -21,18 +21,17 @@ Indexed FASTA: [BSA_concatenated_target_decoy.fasta.cui](https://github.com/jori
 | Charge range | 2-4+ |
 | Peptide length | 6-25 |
 | Annotation level | 0 |
-| Gene mapping | 0|
+| Gene annotation | 0|
 
 ### X!Tandem settings
 |**Parameter**|**Setting**|
 |--------------------|-----------|
 | Dynamic range | 1000 |
 | Minimum fragment | _m/z_ 100 |
-| Acetyl | 0 |
-| Pyrolidone | 0 |
+| Acetyl | 1 |
+| Pyrolidone | 1 |
 | Refinement | 0 |
 | Minimum precursor _m/z_ | 400 |
 
-## MS<sup>1</sup> results
-
 ## MS<sup>2</sup> results
+![MS2 Fold Change](https://github.com/jorismeurs/LESA_Proteomics/blob/master/wiki/MS2_quant.png)
